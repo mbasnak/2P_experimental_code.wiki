@@ -23,7 +23,10 @@ This pipeline has two main components:
 
 ## How to run vision & wind trials
 
-### Closed-loop visual panels  + closed=loop wind
+### Closed-loop wind only
+- If you turn the wind On and choose mode: Closed_Loop, it'll run `run_wind_trial.m` in MATLAB and `socket_client_wind_2p.py` in Python. Note that `socket_client_wind_2p.py` has code for writing FicTrac yaw information to Phidget that feeds into panels controller. However `run_wind_trial.m` does not have any panels code, so nothing will be displayed.
+
+### Closed-loop visual panels  + closed-loop wind
 - Type a "Pattern number" (e.g. 57 for 2px-wide vertical bar) for the visual stimulus.
 - Type an "Airflow (L/min)" for the wind stimulus.
 - If you want to change the offset between these two stimuli, you can specify it in the "Initial pos x (deg)".
