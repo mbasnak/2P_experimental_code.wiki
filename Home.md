@@ -34,7 +34,8 @@ This pipeline has two main components:
   - The wind tube is always at 0 deg. If you specify +90 deg, the bar will initially appear at the right of the fly (viewed from the top) and as the fly moves, this +90 deg offset will be maintained throughout the trial.
 
 ### Static visual bar + wind
+- **Choose "Closed_Loop" for the panels**, even though the panels will not react to fly's movement. This is due to easy of plotting. 
 - Type 63 for the "Pattern number." This pattern has a 2-px wide static bar but with different locations specified as y pos.
 - To specify the location of the static bar, type in a 0-360 deg number in the "Initial pos y (deg)".
-- **Note that you'll need to choose "Closed_Loop" for the panels**, even though the panels will not react to fly's movement. This is due to easy of plotting.
 - You can choose either closed-bar or open-loop for the wind.
+- Note that the bar location will be plotted as panel_y (green) and not panel_x (cyan).
